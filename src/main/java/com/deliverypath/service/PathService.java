@@ -115,7 +115,12 @@ public class PathService {
         return reconstructPath(previousCities, graph, start, dest, distances);
     }
 
-
+    /**
+     * Calculates the fastest route between two cities using Dijkstra's algorithm.
+     * @param start
+     * @param dest
+     * @return PathResponse which  contains the list of cities,roads and total time taken.
+     */
     public PathResponse findFastestPath(String start, String dest) {
         start = start.trim().toLowerCase();
         dest = dest.trim().toLowerCase();
