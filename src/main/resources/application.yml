@@ -1,0 +1,12 @@
+spring:
+    application:
+        name: DeliveryPath
+    datasource:
+        url: jdbc:postgresql://localhost:5432/delivery_path
+        username: delivery
+        password: delivery
+        driver-class-name: org.postgresql.Driver
+    jpa:
+        hibernate:
+            ddl-auto: update
+        show-sql: true

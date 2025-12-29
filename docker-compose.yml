@@ -1,0 +1,11 @@
+services:
+  db:
+    image: postgres:16
+    container_name: deliverypath-db
+    environment:
+      POSTGRES_DB: delivery_path
+      POSTGRES_USER: delivery
+      POSTGRES_PASSWORD: delivery
+    ports:
+      - "5432:5432"
+
